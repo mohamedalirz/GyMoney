@@ -1,0 +1,14 @@
+package com.fullstack.GyMoney;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class GyMoneyApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(GyMoneyApplication.class, args);
+		System.out.println("Server is Running");
+	}
+
+}
